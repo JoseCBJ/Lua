@@ -15,15 +15,6 @@ Develop a functional `.lua` extension for VLC Media Player that reads playlist m
 - [ ] **Step 6: Graphical User Interface** — Building interactive controls (`vlc.dialog`), dropdown menus, and action buttons.
 - [ ] **Step 7: Final Integration** — Connecting genre filtering and randomization logic to the VLC interface.
 
-## 📂 Repository Structure
-
-```text
-├── 01-syntax-basics/       # Conditional logic, operators, and local scope exercises
-├── 02-tables-iteration/    # Playlist mock data filtering using tables and ipairs
-└── vlc-extension/          # (Upcoming) Main VLC Media Player extension script
-
-```
-
 ## 🛠️ Development Environment
 
 * **Editor:** Visual Studio Code
